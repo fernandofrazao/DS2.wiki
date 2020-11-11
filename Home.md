@@ -9,6 +9,6 @@ Muitas pessoas não levam seus animais quando vão passear ou até mesmo levar e
 
 
 ### Sobre o integrante:
-Apaixonado por programação desde os meus 15 anos. Estou cursando o terceiro semestre de ADS, atualmente sou analista de inovação jr e trabalho com aceleração de startups e também com as  as principais programações Java, Hadoop, Python, Spark e PySpark.
+Tenho 25 anos, apaixonado por programação desde os meus 15 anos. Estou cursando o terceiro semestre de ADS, atualmente sou analista de inovação jr e trabalho com aceleração de startups e também com as  as principais programações Java, Hadoop, Python, Spark e PySpark.
 
 ### Menu:
