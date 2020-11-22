@@ -5,5 +5,5 @@
 
 ### Diagrama de Sequência - Solicita Cancelamento
 
-![Diagrama de Sequência - Solicita Cancelamento](https://user-images.githubusercontent.com/45408379/99914750-452ef800-2cde-11eb-933f-5cb187ee93b3.jpg)
+![Diagrama de Sequência - Solicita Cancelamento](https://user-images.githubusercontent.com/45408379/99914778-88896680-2cde-11eb-9656-53e1750b30f8.jpg)
 
